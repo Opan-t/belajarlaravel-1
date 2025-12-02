@@ -2,9 +2,13 @@
 
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\MahasiswaController;
+
+Route::resource('mahasiswa', MahasiswaController::class)->name('mahasiswa', 'mahasiswa');
+
 
 Route::get('/', function () {
-    return view('app');
+    return view('home');
 });
 
 Route::get('/dashboard', function () {
