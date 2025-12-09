@@ -3,7 +3,9 @@
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\MahasiswaController;
+use App\Http\Controllers\GambarAlatController;
 
+Route::resource('gambar_alat', GambarAlatController::class);
 Route::resource('mahasiswa', MahasiswaController::class)->name('mahasiswa', 'mahasiswa');
 
 
